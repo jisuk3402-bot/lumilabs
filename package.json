@@ -1,0 +1,11 @@
+{
+  "name": "lumiela-vercel-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lumièla real-time project dashboard for Vercel static deployment",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel",
+    "deploy:prod": "vercel --prod"
+  }
+}
